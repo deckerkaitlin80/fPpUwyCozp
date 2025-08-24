@@ -1,0 +1,18 @@
+```python
+import random
+
+colors = ['red', 'blue', 'green', 'yellow', 'orange']
+shapes = ['circle', 'square', 'triangle', 'rectangle', 'pentagon']
+
+random_color = random.choice(colors)
+random_shape = random.choice(shapes)
+
+if random_color == 'red' and random_shape == 'circle':
+    print('The object is a red circle.')
+elif random_color == 'blue' and random_shape == 'square':
+    print('The object is a blue square.')
+elif random_color == 'green' and random_shape == 'triangle':
+    print('The object is a green triangle.')
+else:
+    print('The object does not match any specific color and shape combination.')
+```
